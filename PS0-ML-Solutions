@@ -224,3 +224,14 @@ w{new}=0+0.05(-14)=-0.7
 b{new}=0+0.05(-6)=-0.3
 This moves the parameters in the opposite direction, increasing the loss instead of reducing it in this example.
 Therefore, gradient descent subtracts the gradient to move towards the minimum of the loss function.
+
+problem 5
+(a)curve 1 squared error
+   curve 2 absolute error
+(b) For this dataset:
+Mean=(1+2+3+4+100)/5=22
+mean = 22
+median = 3
+therefore c=22 for MSE(mean squared error)
+c=3 for MAE(mean absolute error)
+(c)The squared error is more sensitive to the outlier 100 because large residuals get squared.
