@@ -205,3 +205,22 @@ b{new}=0-0.05(-6)
 b{new}=0.3
 Therefore, after one gradient descent update:
 w=0.7,b=0.3
+(d) The new prediction equation is:
+hat y=0.7x+0.3
+For the first data point, (x=1,y=2):
+hat y=0.7(1)+0.3=1
+For the second data point,(x=3,y=4):
+hat y=0.7(3)+0.3=2.4
+Now calculate the new loss:
+L(0.7,0.3)=1\2[(1-2)^2+(2.4-4)^2]
+=1\2[(-1)^2+(-1.6)^2]
+=1\2[1+2.56]
+L(0.7,0.3)=1.78
+The initial loss was 10 and the new loss is 1.78.
+Since 1.78, the loss has decreased. Therefore, the gradient descent update moved the parameters towards a better solution.
+If we add the gradient instead of subtracting it:
+The update would become:
+w{new}=0+0.05(-14)=-0.7
+b{new}=0+0.05(-6)=-0.3
+This moves the parameters in the opposite direction, increasing the loss instead of reducing it in this example.
+Therefore, gradient descent subtracts the gradient to move towards the minimum of the loss function.
