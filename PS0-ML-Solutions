@@ -277,3 +277,19 @@ L tends to infinity
 This means the cross-entropy loss becomes infinitely large. It shows that cross-entropy heavily penalizes overconfident wrong predictions.
 
 problem 7
+The graph shows:
+- Training error
+- Validation error
+(a) 
+From the graph, the validation error is minimum at polynomial degree 4.
+We do not choose degree 9 even though it has the lowest training error because it has a high validation error. This indicates that the model has learned the training data too closely and does not generalize well to unseen data.
+(b) Degree 1 and degree 9 both have high validation error. 
+Degree 1 – Underfitting
+A degree 1 polynomial is a straight line. It is too simple to capture the complex patterns in the data, resulting in high training and validation errors.
+Degree 9 – Overfitting
+A degree 9 polynomial is very complex and learns the training data too closely. It has very low training error but high validation error because it does not generalize well to unseen data.
+(c)
+The validation set is used to select the best model and tune its parameters. Repeatedly using it for model selection can make the model indirectly adapt to that data.
+Therefore, a separate untouched test set is used to evaluate the final model fairly and estimate its performance on completely unseen data.
+
+problem 8
