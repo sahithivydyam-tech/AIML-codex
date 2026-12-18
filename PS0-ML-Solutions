@@ -293,3 +293,31 @@ The validation set is used to select the best model and tune its parameters. Rep
 Therefore, a separate untouched test set is used to evaluate the final model fairly and estimate its performance on completely unseen data.
 
 problem 8
+Select all lines that classify every training point correctly. Name one point that each wrong line misclassifies.
+There are four candidate lines:
+- Line A: x1+x2=5
+- Line B: x2=3.2
+- Line C: x1=2.8
+- Line D: x2=x1+1
+After observing the positions of the healthy circles and ill crosses in the graphs:
+- Line A: Correctly classifies all training points.
+- Line B: Incorrect. It misclassifies an ill point approximately at (3.5,3) which lies below the line.
+- Line C: Correctly classifies all training points.
+- Line D: Incorrect. It places a healthy point approximately at (0.7,2.6) and an ill point approximately at (3,4.5) on the same side of the line.
+Therefore,
+Correct lines: A and C
+(b) Is this task classification or regression? Is it supervised or unsupervised? What are the features and label?
+This is a classification problem because the model predicts categories such as healthy or ill rather than a numerical value.
+
+It is supervised learning because the training data contains input measurements along with their corresponding labels.
+- Features: \(x_1\) and \(x_2\), the two patient measurements.
+- Label: Healthy or ill.
+(c) Identify the parameters and hyperparameters.
+Given the classifier:
+w1x1+w2x2+b=0
+Parameters: Values learned by the model from training data.
+- \(w_1\): Parameter
+- \(b\): Parameter
+Hyperparameters: Values set by the programmer before or during training.
+- Learning rate \(\eta\): Hyperparameter
+- Number of training epochs: Hyperparameter
