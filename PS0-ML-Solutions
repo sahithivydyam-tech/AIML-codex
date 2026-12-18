@@ -235,3 +235,45 @@ median = 3
 therefore c=22 for MSE(mean squared error)
 c=3 for MAE(mean absolute error)
 (c)The squared error is more sensitive to the outlier 100 because large residuals get squared.
+
+problem 6
+Accuracy is the number of correct predictions divided by the total number of predictions.
+Model A:
+All three probabilities are greater than or equal to 0.5.
+Therefore, all three patients are correctly classified.
+accuracy=3/3*100 
+accuracy = 100 %
+Model B:
+- Patient 1: 0.99 → Correct
+- Patient 2: 0.99 → Correct
+- Patient 3: 0.49 → Incorrect
+accuracy=2/3*100 
+(b) Compute the mean cross-entropy loss of each model.
+The question provides the following values:
+Probability p	Loss -ln p
+0.99	0.010
+0.51	0.673
+0.49	0.713
+Model A:
+All three probabilities are 0.51.
+LA={0.673+0.673+0.673}/{3}
+L_A=0.673
+Model B:
+The probabilities are 0.99, 0.99 and 0.49.
+L_B={0.010+0.010+0.713}/{3}
+L_B={0.733}/{3}
+L_B=0.2443
+(c)Model A has higher accuracy of 100%, whereas Model B has an accuracy of 66.67%.
+However, Model B has a lower cross-entropy loss of 0.2443 compared to Model A's loss of 0.673.
+This happens because accuracy only checks whether the predicted probability is above or below the threshold of 0.5, whereas cross-entropy considers the confidence of the predictions. Model B makes two highly confident correct predictions, resulting in a lower average loss despite one incorrect prediction.
+(d)Given:
+p=0
+Cross-entropy loss:
+L=-ln(p)
+Substituting:
+L=-ln(0)
+Since the logarithm of zero is undefined and approaches negative infinity,
+L tends to infinity
+This means the cross-entropy loss becomes infinitely large. It shows that cross-entropy heavily penalizes overconfident wrong predictions.
+
+problem 7
