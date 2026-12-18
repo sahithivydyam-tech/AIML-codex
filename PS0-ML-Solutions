@@ -170,3 +170,38 @@ w_4=4
 The weight continuously alternates between 4 and -4.
 
 Therefore, the algorithm oscillates around the minimum w=0 without getting closer to it. It neither converges nor diverges because the magnitude of the weight remains constant.
+
+problem 4
+(a) Calculating the initial loss L(0,0).
+Substituting w=0 and b=0:
+For the first data point:
+wx1+b-y1=0(1)+0-2=-2
+For the second data point:
+wx2+b-y2=0(3)+0-4=-4
+Therefore,
+L(0,0)=1/2[(-2)^2+(-4)^2]
+L(0,0)=10
+
+(b) Compute both gradients at (w,b)=(0,0).
+Gradient with respect to weight:
+partial L\partial w
+=(-2)(1)+(-4)(3)
+=-2-12
+=-14
+partial L\partial w=-14
+Gradient with respect to bias:
+partial L\partial b=(-2)+(-4)
+partial L\partial b=-6
+(c) Perform one gradient descent update.
+The update formulas are:
+w{new}=w-neta{partial L}{\partial w}
+b{new}}=b-neta{partial L}{\partial b}
+Substituting the values:
+For weight:
+w{new}=0-0.05(-14)
+{w_{new}=0.7}
+For bias:
+b{new}=0-0.05(-6)
+b{new}=0.3
+Therefore, after one gradient descent update:
+w=0.7,b=0.3
