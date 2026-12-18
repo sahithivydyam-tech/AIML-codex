@@ -1,1 +1,82 @@
+Problem 1 – Neural Networks
+Given
+Each network has:
+- One input neuron
+- Three hidden ReLU neurons
+- One linear output neuron
+ReLU activation:
+ReLU(z)=\max(0,z)
+Network A
+neuron equations:
+from given network in questuon A we can write the following equations
+h1=ReLU(x+0)
+h2=ReLU(x+1)
+h3=ReLU(x+2)
+the breakpoints are x=0,-1,-2
+so the output will be
+y=v1h1+v1h2+v3h3
+so y=h1-2h2+h3
+y=ReLU(x)-2ReLU(x+1)+ReLU(x+2)
+now in regions 
+x<=-2 y=0
+-2<=x<=-1 y=x+2
+-1<=x<=0 -x
+x>0  y=0
+so this graph doesnt match the target function.
 
+Network B
+neuron equations:
+from given network in questuon B we can write the following equations
+h1=ReLU(x+0)
+h2=ReLU(x-1)
+h3=ReLU(x-2)
+the breakpoints are x=0,1,2
+so the output will be
+y=v1h1+v1h2+v3h3
+so y=h1-2h2+h3
+y=ReLU(x)-2ReLU(x-1)+ReLU(x-2)
+now in regions 
+x<=0  y=0
+0<x<1 y=x
+1<x<2  y=2-x
+x>2   y=0
+so this graph matchs the target function.
+
+Network C
+neuron equations:
+from given network in questuon C we can write the following equations
+h1=ReLU(x+0)
+h2=ReLU(x-1)
+h3=ReLU(x-2)
+the breakpoints are x=0,1,2
+so the output will be
+y=v1h1+v1h2+v3h3
+so y=h1-h2+h3
+y=ReLU(x)-ReLU(x-1)+ReLU(x-2)
+now in regions 
+x<=0  y=0
+0<x<1 y=x
+1<x<2  y=1
+x>2   y=x-1
+so this graph doesnot matchs the target function.
+
+Network D
+neuron equations:
+from given network in questuon D we can write the following equations
+h1=ReLU(2x+0)
+h2=ReLU(2x-2)
+h3=ReLU(2x-4)
+the breakpoints are x=0,1,2
+so the output will be
+y=v1h1+v1h2+v3h3
+so y=0.5h1-h2+0.5h3
+y=0.5ReLU(2x)-ReLU(2x-2)+0.5ReLU(2x-4)
+by the property ReLU(2x)=2ReLU(x)
+so y=ReLU(x)-2ReLU(x-1)+ReLU(x-2)
+now in regions 
+x<=0  y=0
+0<x<1 y=x
+1<x<2  y=2-x
+x>2   y=0
+so this graph matchs the target function.
+so the B and D matches the target function.
