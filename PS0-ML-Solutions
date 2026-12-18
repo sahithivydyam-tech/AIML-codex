@@ -104,3 +104,69 @@ so y=4 x<-0.5
  y=-6x+1 x>=(-0.5)
 d)Nonlinear activation functions are needed because without them, multiple layers collapse into a single linear transformation, limiting the network's ability to learn complex patterns.
 Nonlinear activations also help neural networks learn patterns that cannot be represented using a simple straight line, making them useful for solving complex real-world problems.
+
+Problem 3 
+a)Given:
+L(w)=w^2, w0=4
+The gradient descent update rule is:
+w{t+1}=wt-neta L'(wt)
+(a) Derive the update rule
+Given,
+L(w)=w^2
+Differentiating with respect to w,
+L'(w)=2w
+Substituting in the gradient descent formula,
+w{t+1}=wt-neta(2wt)
+Taking wt common,
+w{t+1}=w{t}(1-2neta)
+b) Using the update rule,
+w{t+1}=(1-2neta)wt
+and the initial value w0=4, we get:
+For neta=0.1,
+w{t+1}=0.8wt
+Values: 4, 3.2, 2.56, 2.048, 1.6384, 1.31072.
+The weight gradually approaches zero.
+For neta=0.5,
+w_{t+1}=0
+Values: 4, 0, 0, 0, 0, 0.
+The weight immediately reaches zero.
+For neta=1.0,
+w_{t+1}=-w_t
+Values: 4, -4, 4, -4, 4, -4.
+The weight oscillates between 4 and -4.
+For neta=1.1,
+w_{t+1}=-1.2w_t
+Values: 4, -4.8, 5.76, -6.912, 8.2944, -9.95328.
+The weight oscillates with increasing magnitude.
+Therefore, the correct matching is:
+- Plot (i) – Learning rate 1.1
+- Plot (ii) – Learning rate 0.1
+- Plot (iii) – Learning rate 1.0
+- Plot (iv) – Learning rate 0.5
+From the above calculations:
+- Learning rate 0.1 converges gradually to zero.
+- Learning rate 0.5 reaches zero immediately.
+- Learning rate 1.0 oscillates without converging.
+- Learning rate 1.1 diverges because its magnitude keeps increasing.
+Therefore, among the given learning rates, 0.1 and 0.5 converge to the minimum \(w=0\).
+c)
+For general convergence, the magnitude of the multiplier must be less than 1.
+|1-2neta|<1
+-1<1-2neta<1
+-2<-2neta<0
+Dividing by -2 and reversing the inequality signs
+{0<neta<1}
+Thus, the general range of learning rate for convergence is 0<neta<1.
+d)
+Plot (iii) corresponds to learning rate neta=1.
+Using the update rule,
+w{t+1}=(1-2(1))wt
+w{t+1}=-wt
+Starting with w0=4,
+w1=-4
+w2=4
+w_3=-4
+w_4=4
+The weight continuously alternates between 4 and -4.
+
+Therefore, the algorithm oscillates around the minimum w=0 without getting closer to it. It neither converges nor diverges because the magnitude of the weight remains constant.
