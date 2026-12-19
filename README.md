@@ -90,7 +90,7 @@ The project demonstrates the implementation of image classification using a cust
 
 The results show that MobileNetV2 achieves higher test accuracy than the CNN trained from scratch for this dataset.
 
-Task B: MNIST Unsupervised Learning
+# Task B: MNIST Unsupervised Learning
 
 Overview
 This project explores unsupervised learning using the MNIST handwritten digit dataset. K-Means clustering is used to group similar handwritten digit images without using their labels during training.
